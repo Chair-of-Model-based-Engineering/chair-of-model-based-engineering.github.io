@@ -1,6 +1,7 @@
 ---
 title: "Modellierung und Analyse konfigurierbarer Scheduling-Probleme"
 year: 2024
+month: 8
 ---
 
 # Modellierung und Analyse konfigurierbarer Scheduling-Probleme

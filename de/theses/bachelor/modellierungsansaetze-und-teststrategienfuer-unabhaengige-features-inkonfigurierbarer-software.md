@@ -1,6 +1,7 @@
 ---
 title: "Modellierungsansätze und Teststrategien für unabhängige Features in konfigurierbarer Software"
 year: 2026
+month: 4
 ---
 
 # Modellierungsansätze und Teststrategien für unabhängige Features in konfigurierbarer Software

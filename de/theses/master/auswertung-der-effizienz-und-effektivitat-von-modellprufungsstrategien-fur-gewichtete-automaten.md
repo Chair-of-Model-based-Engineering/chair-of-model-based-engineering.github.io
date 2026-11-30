@@ -1,6 +1,7 @@
 ---
 title: "Auswertung der Effizienz und Effektivität von Modellprüfungsstrategien für Gewichtete Automaten"
 year: 2025
+month: 3
 ---
 
 # Auswertung der Effizienz und Effektivität von Modellprüfungsstrategien für Gewichtete Automaten

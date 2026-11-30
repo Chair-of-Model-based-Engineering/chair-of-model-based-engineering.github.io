@@ -1,6 +1,7 @@
 ---
 title: "Entwicklung eines automatisierten Testwerkzeugs für Enterprise Applications"
 year: 2021
+month: 4
 ---
 
 # Entwicklung eines automatisierten Testwerkzeugs für Enterprise Applications

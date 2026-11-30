@@ -1,6 +1,7 @@
 ---
 title: "Ansätze zum Mutationstesten von Quanten-Programmen"
 year: 2025
+month: 9
 ---
 
 # Ansätze zum Mutationstesten von Quanten-Programmen

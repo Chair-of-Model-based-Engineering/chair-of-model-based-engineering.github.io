@@ -1,6 +1,7 @@
 ---
 title: "Benchmarks zur Performance Evaluation von SAT-Solvern"
 year: 2025
+month: 9
 ---
 
 # Benchmarks zur Performance Evaluation von SAT-Solvern

@@ -1,6 +1,7 @@
 ---
 title: "Sample-based Testing of Configurable Software using Reinforcement Learning"
 year: 2026
+month: 4
 ---
 
 # Sample-based Testing of Configurable Software using Reinforcement Learning

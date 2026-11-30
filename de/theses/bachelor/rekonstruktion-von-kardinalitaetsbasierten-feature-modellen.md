@@ -1,6 +1,7 @@
 ---
 title: "Rekonstruktion von kardinalitätsbasierten Feature-Modellen"
 year: 2025
+month: 9
 ---
 
 # Rekonstruktion von kardinalitätsbasierten Feature-Modellen

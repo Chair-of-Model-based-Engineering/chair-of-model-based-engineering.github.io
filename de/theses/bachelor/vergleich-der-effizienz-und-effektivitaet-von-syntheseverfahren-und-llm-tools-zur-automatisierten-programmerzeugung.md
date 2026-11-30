@@ -1,6 +1,7 @@
 ---
 title: "Vergleich der Effizienz und Effektivität von Syntheseverfahren und LLM-Tools zur automatisierten Programmerzeugung"
 year: 2025
+month: 3
 ---
 
 # Vergleich der Effizienz und Effektivität von Syntheseverfahren und LLM-Tools zur automatisierten Programmerzeugung

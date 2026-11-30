@@ -1,6 +1,7 @@
 ---
 title: "Strukturierte Literaturrecherche zu datenorientierten Prozessanalyse-Ansätzen"
 year: 2024
+month: 10
 ---
 
 # Strukturierte Literaturrecherche zu datenorientierten Prozessanalyse-Ansätzen

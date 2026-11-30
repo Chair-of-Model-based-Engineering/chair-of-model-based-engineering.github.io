@@ -1,6 +1,7 @@
 ---
 title: "Anfrage-spezifische Synthese großer Testdatensätze für relationale Datenbanken"
 year: 2023
+month: 10
 ---
 
 # Anfrage-spezifische Synthese großer Testdatensätze für relationale Datenbanken

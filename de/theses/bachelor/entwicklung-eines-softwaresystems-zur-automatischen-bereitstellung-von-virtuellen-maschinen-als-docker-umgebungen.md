@@ -1,6 +1,7 @@
 ---
 title: "Entwicklung eines Softwaresystems zur automatischen Bereitstellung von virtuellen Maschinen als Docker-Umgebungen"
 year: 2025
+month: 9
 ---
 
 # Entwicklung eines Softwaresystems zur automatischen Bereitstellung von virtuellen Maschinen als Docker-Umgebungen

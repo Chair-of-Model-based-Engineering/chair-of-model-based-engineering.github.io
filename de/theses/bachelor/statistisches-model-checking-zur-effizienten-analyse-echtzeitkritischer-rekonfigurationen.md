@@ -1,6 +1,7 @@
 ---
 title: "Statistisches Model-Checking zur effizienten Analyse echtzeitkritischer Rekonfigurationen"
 year: 2021
+month: 8
 ---
 
 # Statistisches Model-Checking zur effizienten Analyse echtzeitkritischer Rekonfigurationen

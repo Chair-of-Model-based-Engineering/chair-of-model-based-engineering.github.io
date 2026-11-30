@@ -1,6 +1,7 @@
 ---
 title: "Experimentelle Auswertung von Unit-Test-Generatoren für Java-Programme"
 year: 2024
+month: 2
 ---
 
 # Experimentelle Auswertung von Unit-Test-Generatoren für Java-Programme

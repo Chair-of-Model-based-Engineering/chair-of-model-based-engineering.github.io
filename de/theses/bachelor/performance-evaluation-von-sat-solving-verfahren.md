@@ -1,6 +1,7 @@
 ---
 title: "Performance-Evaluation von SAT-Solving-Verfahren"
 year: 2023
+month: 8
 ---
 
 # Performance-Evaluation von SAT-Solving-Verfahren

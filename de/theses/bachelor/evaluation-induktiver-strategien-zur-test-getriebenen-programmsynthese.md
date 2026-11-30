@@ -1,6 +1,7 @@
 ---
 title: "Evaluation induktiver Strategien zur Test-getriebenen Programmsynthese"
 year: 2022
+month: 9
 ---
 
 # Evaluation induktiver Strategien zur Test-getriebenen Programmsynthese

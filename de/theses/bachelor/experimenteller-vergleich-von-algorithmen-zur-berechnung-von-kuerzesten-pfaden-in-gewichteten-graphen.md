@@ -1,6 +1,7 @@
 ---
 title: "Experimenteller Vergleich von Algorithmen zur Berechnung von kürzesten Pfaden in gewichteten Graphen"
 year: 2026
+month: 2
 ---
 
 # Experimenteller Vergleich von Algorithmen zur Berechnung von kürzesten Pfaden in gewichteten Graphen

@@ -1,6 +1,7 @@
 ---
 title: "Analyse echtzeitkritischer Rekonfigurationsentscheidungen für dynamische Software-Produktlinien"
 year: 2020
+month: 8
 ---
 
 # Analyse echtzeitkritischer Rekonfigurationsentscheidungen für dynamische Software-Produktlinien

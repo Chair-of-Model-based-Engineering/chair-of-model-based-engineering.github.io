@@ -1,6 +1,7 @@
 ---
 title: "Priorisierungsstrategien für die SAT-basierte Analyse von Konfigurationsmodellen variantenreicher Software"
 year: 2021
+month: 9
 ---
 
 # Priorisierungsstrategien für die SAT-basierte Analyse von Konfigurationsmodellen variantenreicher Software

@@ -1,6 +1,7 @@
 ---
 title: "Konzeption und Implementierung einer Anwendung zur Darstellung von Algorithmen zur Versionsverwaltung"
 year: 2025
+month: 3
 ---
 
 # Konzeption und Implementierung einer Anwendung zur Darstellung von Algorithmen zur Versionsverwaltung

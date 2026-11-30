@@ -1,6 +1,7 @@
 ---
 title: "Testdatengenerierung zum automatisierten Regressionstesten von Service-Applikationen im Maschinenbau"
 year: 2022
+month: 10
 ---
 
 # Testdatengenerierung zum automatisierten Regressionstesten von Service-Applikationen im Maschinenbau

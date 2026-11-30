@@ -1,6 +1,7 @@
 ---
 title: "Fallstudien zum Vergleich von relationalen Datenbanksystemen und Graphdatenbanken in Neo4J"
 year: 2021
+month: 1
 ---
 
 # Fallstudien zum Vergleich von relationalen Datenbanksystemen und Graphdatenbanken in Neo4J

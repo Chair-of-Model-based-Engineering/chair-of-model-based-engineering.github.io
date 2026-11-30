@@ -1,6 +1,7 @@
 ---
 title: "Regelbasiertes Mischen von Programmvarianten"
 year: 2020
+month: 11
 ---
 
 # Regelbasiertes Mischen von Programmvarianten

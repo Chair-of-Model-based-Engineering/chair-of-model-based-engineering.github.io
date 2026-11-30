@@ -1,6 +1,7 @@
 ---
 title: "Vergleich des SQL-Sprachumfangs ausgewählter relationaler Datenbanksysteme"
 year: 2021
+month: 11
 ---
 
 # Vergleich des SQL-Sprachumfangs ausgewählter relationaler Datenbanksysteme

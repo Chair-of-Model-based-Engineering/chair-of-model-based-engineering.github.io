@@ -1,6 +1,7 @@
 ---
 title: "Entwicklung einer integrierten Web-Applikation zur automatisierten Testdatensynthese für SQL-Datenbanken"
 year: 2024
+month: 1
 ---
 
 # Entwicklung einer integrierten Web-Applikation zur automatisierten Testdatensynthese für SQL-Datenbanken

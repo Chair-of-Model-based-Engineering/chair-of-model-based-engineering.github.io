@@ -1,6 +1,7 @@
 ---
 title: "Shortest-Path Search in Multi-Weighted Automata"
 year: 2026
+month: 5
 ---
 
 # Shortest-Path Search in Multi-Weighted Automata

@@ -1,6 +1,7 @@
 ---
 title: "Modellbasierte Rückverfolgbarkeit in Produktionsabläufen"
 year: 2024
+month: 5
 ---
 
 # Modellbasierte Rückverfolgbarkeit in Produktionsabläufen

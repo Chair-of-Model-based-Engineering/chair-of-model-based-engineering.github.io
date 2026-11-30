@@ -1,6 +1,7 @@
 ---
 title: "Modellbasierte Kompositionsstrategien für Microservices eines Web-basierten Service-Portals"
 year: 2024
+month: 2
 ---
 
 # Modellbasierte Kompositionsstrategien für Microservices eines Web-basierten Service-Portals

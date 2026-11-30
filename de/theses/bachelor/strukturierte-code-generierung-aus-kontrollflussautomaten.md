@@ -1,6 +1,7 @@
 ---
 title: "Strukturierte Code-Generierung aus Kontrollflussautomaten"
 year: 2021
+month: 9
 ---
 
 # Strukturierte Code-Generierung aus Kontrollflussautomaten

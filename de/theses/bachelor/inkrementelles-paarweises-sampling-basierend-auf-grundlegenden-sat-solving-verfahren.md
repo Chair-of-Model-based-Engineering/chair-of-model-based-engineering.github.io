@@ -1,6 +1,7 @@
 ---
 title: "Inkrementelles Paarweises Sampling basierend auf grundlegenden SAT Solving Verfahren"
 year: 2023
+month: 2
 ---
 
 # Inkrementelles Paarweises Sampling basierend auf grundlegenden SAT Solving Verfahren

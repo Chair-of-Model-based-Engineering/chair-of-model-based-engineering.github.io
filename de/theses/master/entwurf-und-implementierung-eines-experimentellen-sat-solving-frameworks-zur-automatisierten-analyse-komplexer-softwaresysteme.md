@@ -1,6 +1,7 @@
 ---
 title: "Entwurf und Implementierung eines experimentellen SAT-Solving-Frameworks zur automatisierten Analyse komplexer Softwaresysteme"
 year: 2021
+month: 1
 ---
 
 # Entwurf und Implementierung eines experimentellen SAT-Solving-Frameworks zur automatisierten Analyse komplexer Softwaresysteme

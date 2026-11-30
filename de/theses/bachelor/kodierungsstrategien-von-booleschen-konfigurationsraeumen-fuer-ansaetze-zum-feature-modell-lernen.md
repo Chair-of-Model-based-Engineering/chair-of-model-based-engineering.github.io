@@ -1,6 +1,7 @@
 ---
 title: "Kodierungsstrategien von boole’schen Konfigurationsräumen für Ansätze zum Feature-Modell-Lernen"
 year: 2024
+month: 2
 ---
 
 # Kodierungsstrategien von boole’schen Konfigurationsräumen für Ansätze zum Feature-Modell-Lernen

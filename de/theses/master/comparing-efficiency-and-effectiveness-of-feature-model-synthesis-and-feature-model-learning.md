@@ -1,6 +1,7 @@
 ---
 title: "Vergleich der Effizienz und Effektivität von Feature-Modell-Synthese und Feature-Modell-Lernen"
 year: 2023
+month: 9
 ---
 
 # Vergleich der Effizienz und Effektivität von Feature-Modell-Synthese und Feature-Modell-Lernen

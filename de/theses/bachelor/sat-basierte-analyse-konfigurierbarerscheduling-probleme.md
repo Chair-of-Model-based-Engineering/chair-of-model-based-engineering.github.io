@@ -1,6 +1,7 @@
 ---
 title: "SAT-basierte Analyse konfigurierbarer Scheduling-Probleme"
 year: 2025
+month: 8
 ---
 
 # SAT-basierte Analyse konfigurierbarer Scheduling-Probleme

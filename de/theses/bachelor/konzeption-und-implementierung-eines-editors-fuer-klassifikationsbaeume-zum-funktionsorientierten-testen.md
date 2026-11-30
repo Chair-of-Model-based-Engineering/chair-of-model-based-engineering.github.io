@@ -1,6 +1,7 @@
 ---
 title: "Konzeption und Implementierung eines Editors für Klassifikationsbäume zum Funktionsorientierten Testen"
 year: 2024
+month: 2
 ---
 
 # Konzeption und Implementierung eines Editors für Klassifikationsbäume zum Funktionsorientierten Testen

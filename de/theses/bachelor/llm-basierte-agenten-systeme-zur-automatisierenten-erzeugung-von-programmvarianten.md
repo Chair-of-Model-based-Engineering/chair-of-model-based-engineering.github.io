@@ -1,6 +1,7 @@
 ---
 title: "LLM-basierte Agenten-Systeme zur automatisierten Erzeugung von Programmvarianten"
 year: 2026
+month: 9
 ---
 
 # LLM-basierte Agenten-Systeme zur automatisierten Erzeugung von Programmvarianten

@@ -1,6 +1,7 @@
 ---
 title: "Integration und Evaluation von Werkzeugen zur Programmanalyse für den Einsatz in der Lehre"
 year: 2022
+month: 11
 ---
 
 # Integration und Evaluation von Werkzeugen zur Programmanalyse für den Einsatz in der Lehre

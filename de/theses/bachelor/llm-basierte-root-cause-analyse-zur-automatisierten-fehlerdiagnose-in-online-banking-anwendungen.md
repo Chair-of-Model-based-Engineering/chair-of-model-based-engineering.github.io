@@ -1,6 +1,7 @@
 ---
 title: "LLM-basierte Root-Cause-Analyse zur automatisierten Fehlerdiagnose in Online-Banking-Anwendungen"
 year: 2025
+month: 9
 ---
 
 # LLM-basierte Root-Cause-Analyse zur automatisierten Fehlerdiagnose in Online-Banking-Anwendungen

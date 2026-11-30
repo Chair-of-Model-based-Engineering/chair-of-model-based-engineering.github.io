@@ -1,6 +1,7 @@
 ---
 title: "Transformation und Analyse von parallelen Datenbankprozessen"
 year: 2024
+month: 10
 ---
 
 # Transformation und Analyse von parallelen Datenbankprozessen

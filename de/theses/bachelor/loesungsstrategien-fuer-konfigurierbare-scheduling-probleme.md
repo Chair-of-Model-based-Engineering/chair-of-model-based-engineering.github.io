@@ -1,6 +1,7 @@
 ---
 title: "Lösungsstrategien für konfigurierbare Scheduling-Probleme"
 year: 2026
+month: 3
 ---
 
 # Lösungsstrategien für konfigurierbare Scheduling-Probleme

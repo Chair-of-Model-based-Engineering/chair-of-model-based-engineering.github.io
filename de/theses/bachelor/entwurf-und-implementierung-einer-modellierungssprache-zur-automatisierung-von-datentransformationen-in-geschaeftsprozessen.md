@@ -1,6 +1,7 @@
 ---
 title: "Entwurf und Implementierung einer Modellierungssprache zur Automatisierung von Datentransformationen in Geschäftsprozessen"
 year: 2022
+month: 6
 ---
 
 # Entwurf und Implementierung einer Modellierungssprache zur Automatisierung von Datentransformationen in Geschäftsprozessen

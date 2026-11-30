@@ -1,6 +1,7 @@
 ---
 title: "Performance-Vergleich von BDD-basierten und SAT-basierten Analysestrategien für Konfigurationsmodelle"
 year: 2021
+month: 11
 ---
 
 # Performance-Vergleich von BDD-basierten und SAT-basierten Analysestrategien für Konfigurationsmodelle

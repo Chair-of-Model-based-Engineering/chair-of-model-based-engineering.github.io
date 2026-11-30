@@ -1,6 +1,7 @@
 ---
 title: "Conflict-driven Clause-Learning-Strategien zur Analyse von Konfigurationsmodellen"
 year: 2022
+month: 3
 ---
 
 # Conflict-driven Clause-Learning-Strategien zur Analyse von Konfigurationsmodellen

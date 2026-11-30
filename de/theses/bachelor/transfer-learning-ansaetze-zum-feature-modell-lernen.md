@@ -1,6 +1,7 @@
 ---
 title: "Transfer-Learning-Ansätze zum Feature-Modell-Lernen"
 year: 2024
+month: 11
 ---
 
 # Transfer-Learning-Ansätze zum Feature-Modell-Lernen

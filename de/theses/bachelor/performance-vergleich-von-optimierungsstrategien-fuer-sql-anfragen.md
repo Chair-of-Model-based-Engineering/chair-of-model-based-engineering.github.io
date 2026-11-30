@@ -1,6 +1,7 @@
 ---
 title: "Performance-Vergleich von Optimierungsstrategien für SQL Anfragen"
 year: 2022
+month: 11
 ---
 
 # Performance-Vergleich von Optimierungsstrategien für SQL Anfragen

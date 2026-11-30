@@ -1,11 +1,12 @@
 ---
 title: "Testfall-Generierung für Anwendungen mit unendlichem Konfigurationsraum am Beispiel einer Controlling-Software zur Leistungsplanung im Krankenhaus"
-year: 2021
+year: 2022
+month: 1
 ---
 
 # Testfall-Generierung für Anwendungen mit unendlichem Konfigurationsraum am Beispiel einer Controlling-Software zur Leistungsplanung im Krankenhaus
 
-**Masterarbeit** (abgeschlossen 2021)
+**Masterarbeit** (abgeschlossen 2022)
 
 Erstbetreuer: [Prof. Dr. Malte Lochau](/de/team/malte-lochau/)
 

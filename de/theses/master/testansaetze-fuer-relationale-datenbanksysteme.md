@@ -1,6 +1,7 @@
 ---
 title: "Testansätze für relationale Datenbanksysteme"
 year: 2023
+month: 11
 ---
 
 # Testansätze für relationale Datenbanksysteme

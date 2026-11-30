@@ -9,8 +9,11 @@
 {%- assign years = with_page | concat: without_page | sort: 'title' | group_by: 'year' | sort: 'name' | reverse -%}
 <ul>
 {%- for year in years %}
-{%- for thesis in year.items %}
+  {%- assign months = year.items | group_by: 'month' | sort: 'name' | reverse %}
+  {%- for month in months %}
+    {%- for thesis in month.items %}
 <li>{% if thesis.url %}<a href="{{ thesis.url | relative_url }}">{{ thesis.title }}</a>{% else %}{{ thesis.title }}{% endif %} ({{ year.name }})</li>
-{%- endfor %}
+    {%- endfor %}
+  {%- endfor %}
 {%- endfor %}
 </ul>
