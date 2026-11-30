@@ -19,6 +19,7 @@ Terminvergabe per E-Mail.
 
 ## Betreute Abschlussarbeiten
 
+- [LLM-basierte Agenten-Systeme zur automatisierten Erzeugung von Programmvarianten](/de/theses/bachelor/llm-basierte-agenten-systeme-zur-automatisierenten-erzeugung-von-programmvarianten) (2026)
 - [Modellierungsansätze und Teststrategien für unabhängige Features in konfigurierbarer Software](/de/theses/bachelor/modellierungsansaetze-und-teststrategienfuer-unabhaengige-features-inkonfigurierbarer-software/) (2026)
 
 ## Publikationen
