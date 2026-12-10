@@ -32,8 +32,8 @@ With prior registration via email.
 - I presented our papers at VaMoS’24, VaMoS’25, SPLC’25 and VARIABILITY 2026.
 - I organized the MODEVAR-Workshop at VARIABILITY 2026.
 - I was part of the Program Committee of the Workshop Re:Volution 2025 and the Demonstration and Tools track at VARIABLITY 2026.
+- I presented my research project at FOSD’23 through FOSD’26.
 - I was a sub-reviewer for SPLC’23, SOSYM-23, SETTA 2023, VaMoS’24, SPLC’24, VST 2025 and SPLC’25.
-- I presented my research project at FOSD’23, FOSD’24 and FOSD’25.
 - I took part in the “Probability in Computer Science (PICS) 2024” summer school.
 
 ## Teaching
