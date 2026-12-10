@@ -31,4 +31,4 @@ Vorlesungs- und Übungsmaterialien sowie Ankündigungen werden [**im Moodle-Kurs
 ## Zugeordnete Personen
 
 - Vorlesung: [Prof. Dr. rer. nat. Malte Lochau](/de/team/malte-lochau/)
-- Übung: [M. Sc. Robert Müller](/de/team/robert-mueller/)
+- Übung: [M. Sc. Adrián Marín Boyero](/de/team/adrian-marin-boyero/)

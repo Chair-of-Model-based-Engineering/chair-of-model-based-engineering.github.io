@@ -31,4 +31,4 @@ Lecture and exercise materials as well as announcements are published [**in the 
 ## Associated persons
 
 - Lecture: [Prof. Dr. rer. nat. Malte Lochau](/en/team/malte-lochau/)
-- Exercise: [M. Sc. Robert Müller](/en/team/robert-mueller/)
+- Exercise: [M. Sc. Adrián Marín Boyero](/en/team/adrian-marin-boyero/)

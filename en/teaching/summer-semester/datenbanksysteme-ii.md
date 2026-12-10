@@ -28,4 +28,4 @@ Lecture and exercise materials as well as announcements are published **[in the 
 ## Associated persons
 
 - Lecture: [Prof. Dr. rer. nat. Malte Lochau](/en/team/malte-lochau/)
-- Exercise: M. Sc. Tobias Schüler
+- Exercise: [M. Sc. Evelyn Rühl](/en/team/evelyn-ruehl/)

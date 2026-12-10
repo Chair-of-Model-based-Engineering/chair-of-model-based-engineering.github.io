@@ -28,4 +28,4 @@ Vorlesungs- und Übungsmaterialien sowie Ankündigungen werden **[im Moodle-Kurs
 ## Zugeordnete Personen
 
 - Vorlesung: [Prof. Dr. rer. nat. Malte Lochau](/de/team/malte-lochau/)
-- Übung: TBD
+- Übung: [M. Sc. Evelyn Rühl](/en/team/evelyn-ruehl/)
