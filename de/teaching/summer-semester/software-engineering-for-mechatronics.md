@@ -4,7 +4,7 @@ title: "Software Engineering für Mechatroniker"
 
 # Software Engineering für Mechatroniker
 
-**Wintersemester**
+**Sommersemester**
 
 **Veranstaltungsnummern:** 43MBE1021V (Vorlesung) und 43MBE1022V (Übung)
 

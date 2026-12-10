@@ -85,7 +85,6 @@
   office: H-C 8331
   page: true
 
-# Template entries for new student assistants: replace name, email and photo.
 - id: simon-imran-butt
   group: students
   name: B. Sc. Simon Imran Butt

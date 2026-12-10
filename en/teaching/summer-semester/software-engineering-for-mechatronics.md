@@ -4,7 +4,7 @@ title: "Software Engineering for Mechatronics"
 
 # Software Engineering for Mechatronics
 
-**Winter semester**
+**Summer semester**
 
 **Event numbers:** 43MBE1021V (Lecture) and 43MBE1022V (Exercise)
 

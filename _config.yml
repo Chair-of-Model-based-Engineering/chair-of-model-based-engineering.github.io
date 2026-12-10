@@ -1,5 +1,15 @@
 title: MBE
 
+i18n:
+  de:
+    home_title: "Modellbasierte Entwicklung (MBE) · Universität Siegen"
+    suffix: "MBE · Uni Siegen"
+    description: "Professur für Modellbasierte Entwicklung (MBE) an der Universität Siegen (Uni Siegen): Lehre, Forschung und Team."
+  en:
+    home_title: "Model-Based Engineering (MBE) · University of Siegen"
+    suffix: "MBE · Uni Siegen"
+    description: "Chair of Model-Based Engineering (MBE) at the University of Siegen (Uni Siegen): teaching, research and team."
+
 # Leave empty for an organization site (<org>.github.io).
 # For a project site set it to "/<repository-name>".
 baseurl: ""

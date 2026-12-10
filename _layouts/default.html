@@ -27,10 +27,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ page.title }} · {{ site.title }}</title>
+  {%- assign t = site.i18n[page.lang] %}
+  {%- if page.url == '/de/' or page.url == '/en/' %}
+  <title>{{ t.home_title }}</title>
+  {%- else %}
+  <title>{{ page.title }} · {{ t.suffix }}</title>
+  {%- endif %}
+  <meta name="description" content="{{ page.description | default: t.description }}">
   {%- if other_page %}
   <link rel="alternate" hreflang="de" href="{{ url_de | absolute_url }}">
   <link rel="alternate" hreflang="en" href="{{ url_en | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
   {%- endif %}
   <link rel="icon" type="image/png" href="{{ '/assets/img/mbe-websitelogo.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
