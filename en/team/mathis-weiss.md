@@ -18,6 +18,7 @@ With prior registration via email.
 
 ## Publications
 - Mathis Weiß, Simon Imran Butt, Evelyn Rühl, and Malte Lochau. "Reconstruction of Cardinality Constraints for Multi-instance Configuration Spaces." In International Conference on Software and Systems Reuse, Product Lines, and Configuration (pp. 437-456). 2026 [[Springer](https://link.springer.com/chapter/10.1007/978-3-032-40763-4_24)]
+- Robert Müller, Mathis Weiß, and Malte Lochau. Multi-instance configuration optimization based on non-deterministic weighted automata over signed featured multisets. Software Systems Modeling (2026). [[Springer](https://link.springer.com/article/10.1007/s10270-026-01447-w)]
 - Mathis Weiß, Eric Stepping, Max Breit, and Malte Lochau. "Configurable Scheduling Problems: Modeling and Anomaly Detection". In International Conference on Software and Systems Reuse, Product Lines, and Configuration (pp. 123-139). 2026  [[Springer](https://link.springer.com/chapter/10.1007/978-3-032-40421-3_11)]
 - Mathis Weiß, Robert Müller, Lukas Güthing, Tobias Vente, Lukas Wegmeth, Ina Schaefer, and Malte Lochau. “Automated Learning of Software Configuration Spaces is not Easy.” In Proceedings of the 29th ACM International Systems and Software Product Line Conference – Volume A (SPLC-A ’25). 2025 [[ACM Digital Library](https://dl.acm.org/doi/10.1145/3744915.3748458)]
 - Robert Müller, Mathis Weiß, and Malte Lochau. “Finding Optimal Configurations of Cardinality-based Feature Models using Weighted Automata.” In Proceedings of the 29th ACM International Systems and Software Product Line Conference – Volume A (SPLC-A ’25). 2025 [[ACM Digital Library](https://dl.acm.org/doi/10.1145/3744915.3748464)]
@@ -31,8 +32,8 @@ With prior registration via email.
 - I presented our papers at VaMoS’24, VaMoS’25, SPLC’25 and VARIABILITY 2026.
 - I organized the MODEVAR-Workshop at VARIABILITY 2026.
 - I was part of the Program Committee of the Workshop Re:Volution 2025 and the Demonstration and Tools track at VARIABLITY 2026.
+- I presented my research project at FOSD’23 through FOSD’26.
 - I was a sub-reviewer for SPLC’23, SOSYM-23, SETTA 2023, VaMoS’24, SPLC’24, VST 2025 and SPLC’25.
-- I presented my research project at FOSD’23, FOSD’24 and FOSD’25.
 - I took part in the “Probability in Computer Science (PICS) 2024” summer school.
 
 ## Teaching
